@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-27T20:54:54.046437",
+  "timestamp": "2026-11-28T19:45:17.508573",
   "pokemon_data": {
-    "id": "0711",
-    "name": "Gourgeist-Average",
-    "types": "Ghost, Grass",
-    "species": "Pumpkin Pok\u00e9mon",
-    "height": "0.9 m",
+    "id": "0860",
+    "name": "Morgrem",
+    "types": "Dark, Fairy",
+    "species": "Devious Pok\u00e9mon",
+    "height": "0.8 m",
     "weight": "12.5 kg",
-    "abilities": "Pickup, Frisk, Insomnia",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png"
+    "abilities": "Prankster, Frisk, Pickpocket",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/860.png"
   }
 }
