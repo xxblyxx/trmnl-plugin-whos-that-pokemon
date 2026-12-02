@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-01T01:31:48.377614",
+  "timestamp": "2026-12-02T10:28:35.064402",
   "pokemon_data": {
-    "id": "0131",
-    "name": "Lapras",
-    "types": "Water, Ice",
-    "species": "Transport Pok\u00e9mon",
-    "height": "2.5 m",
-    "weight": "220.0 kg",
-    "abilities": "Water-Absorb, Shell-Armor, Hydration",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png"
+    "id": "0666",
+    "name": "Vivillon",
+    "types": "Bug, Flying",
+    "species": "Scale Pok\u00e9mon",
+    "height": "1.2 m",
+    "weight": "17.0 kg",
+    "abilities": "Shield-Dust, Compound-Eyes, Friend-Guard",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png"
   }
 }
