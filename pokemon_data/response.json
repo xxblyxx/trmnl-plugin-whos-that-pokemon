@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-04T20:32:21.705351",
+  "timestamp": "2026-12-05T20:08:08.194792",
   "pokemon_data": {
-    "id": "0495",
-    "name": "Snivy",
-    "types": "Grass",
-    "species": "Grass Snake Pok\u00e9mon",
-    "height": "0.6 m",
-    "weight": "8.1 kg",
-    "abilities": "Overgrow, Contrary",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png"
+    "id": "0381",
+    "name": "Latios",
+    "types": "Dragon, Psychic",
+    "species": "Eon Pok\u00e9mon",
+    "height": "2.0 m",
+    "weight": "60.0 kg",
+    "abilities": "Levitate",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png"
   }
 }
