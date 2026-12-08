@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-06T20:08:32.001442",
+  "timestamp": "2026-12-08T01:38:35.919336",
   "pokemon_data": {
-    "id": "0465",
-    "name": "Tangrowth",
-    "types": "Grass",
-    "species": "Vine Pok\u00e9mon",
-    "height": "2.0 m",
-    "weight": "128.6 kg",
-    "abilities": "Chlorophyll, Leaf-Guard, Regenerator",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/465.png"
+    "id": "0281",
+    "name": "Kirlia",
+    "types": "Psychic, Fairy",
+    "species": "Emotion Pok\u00e9mon",
+    "height": "0.8 m",
+    "weight": "20.2 kg",
+    "abilities": "Synchronize, Trace, Telepathy",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png"
   }
 }
