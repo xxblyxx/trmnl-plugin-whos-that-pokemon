@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T01:38:35.919336",
+  "timestamp": "2026-12-08T23:20:58.430509",
   "pokemon_data": {
-    "id": "0281",
-    "name": "Kirlia",
-    "types": "Psychic, Fairy",
-    "species": "Emotion Pok\u00e9mon",
-    "height": "0.8 m",
-    "weight": "20.2 kg",
-    "abilities": "Synchronize, Trace, Telepathy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png"
+    "id": "0403",
+    "name": "Shinx",
+    "types": "Electric",
+    "species": "Flash Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "9.5 kg",
+    "abilities": "Rivalry, Intimidate, Guts",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png"
   }
 }
