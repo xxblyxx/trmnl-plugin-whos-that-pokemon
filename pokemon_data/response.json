@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-11T05:35:30.023339",
+  "timestamp": "2026-12-12T05:32:34.553356",
   "pokemon_data": {
-    "id": "0436",
-    "name": "Bronzor",
-    "types": "Steel, Psychic",
-    "species": "Bronze Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "60.5 kg",
-    "abilities": "Levitate, Heatproof, Heavy-Metal",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png"
+    "id": "0732",
+    "name": "Trumbeak",
+    "types": "Normal, Flying",
+    "species": "Bugle Beak Pok\u00e9mon",
+    "height": "0.6 m",
+    "weight": "14.8 kg",
+    "abilities": "Keen-Eye, Skill-Link, Pickup",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/732.png"
   }
 }
