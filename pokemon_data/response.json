@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-12T05:32:34.553356",
+  "timestamp": "2026-12-13T04:07:56.647548",
   "pokemon_data": {
-    "id": "0732",
-    "name": "Trumbeak",
-    "types": "Normal, Flying",
-    "species": "Bugle Beak Pok\u00e9mon",
-    "height": "0.6 m",
-    "weight": "14.8 kg",
-    "abilities": "Keen-Eye, Skill-Link, Pickup",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/732.png"
+    "id": "0793",
+    "name": "Nihilego",
+    "types": "Rock, Poison",
+    "species": "Parasite Pok\u00e9mon",
+    "height": "1.2 m",
+    "weight": "55.5 kg",
+    "abilities": "Beast-Boost",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/793.png"
   }
 }
