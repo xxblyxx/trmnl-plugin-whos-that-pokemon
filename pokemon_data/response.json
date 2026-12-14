@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-13T04:07:56.647548",
+  "timestamp": "2026-12-14T03:33:02.744647",
   "pokemon_data": {
-    "id": "0793",
-    "name": "Nihilego",
-    "types": "Rock, Poison",
-    "species": "Parasite Pok\u00e9mon",
-    "height": "1.2 m",
-    "weight": "55.5 kg",
-    "abilities": "Beast-Boost",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/793.png"
+    "id": "0549",
+    "name": "Lilligant",
+    "types": "Grass",
+    "species": "Flowering Pok\u00e9mon",
+    "height": "1.1 m",
+    "weight": "16.3 kg",
+    "abilities": "Chlorophyll, Own-Tempo, Leaf-Guard",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/549.png"
   }
 }
