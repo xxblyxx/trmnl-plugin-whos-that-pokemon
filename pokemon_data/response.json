@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-23T18:51:08.707881",
+  "timestamp": "2026-12-24T18:30:18.577641",
   "pokemon_data": {
-    "id": "0986",
-    "name": "Brute-Bonnet",
-    "types": "Grass, Dark",
+    "id": "0990",
+    "name": "Iron-Treads",
+    "types": "Ground, Steel",
     "species": "Paradox Pok\u00e9mon",
-    "height": "1.2 m",
-    "weight": "21.0 kg",
-    "abilities": "Protosynthesis",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png"
+    "height": "0.9 m",
+    "weight": "240.0 kg",
+    "abilities": "Quark-Drive",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png"
   }
 }
