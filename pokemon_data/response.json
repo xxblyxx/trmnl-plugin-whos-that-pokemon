@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-27T17:54:27.931037",
+  "timestamp": "2026-12-28T22:10:54.365289",
   "pokemon_data": {
-    "id": "0563",
-    "name": "Cofagrigus",
-    "types": "Ghost",
-    "species": "Coffin Pok\u00e9mon",
-    "height": "1.7 m",
-    "weight": "76.5 kg",
-    "abilities": "Mummy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png"
+    "id": "0481",
+    "name": "Mesprit",
+    "types": "Psychic",
+    "species": "Emotion Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "0.3 kg",
+    "abilities": "Levitate",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/481.png"
   }
 }
