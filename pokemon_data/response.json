@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T22:10:54.365289",
+  "timestamp": "2026-12-29T19:46:16.444157",
   "pokemon_data": {
-    "id": "0481",
-    "name": "Mesprit",
-    "types": "Psychic",
-    "species": "Emotion Pok\u00e9mon",
-    "height": "0.3 m",
-    "weight": "0.3 kg",
-    "abilities": "Levitate",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/481.png"
+    "id": "0823",
+    "name": "Corviknight",
+    "types": "Flying, Steel",
+    "species": "Raven Pok\u00e9mon",
+    "height": "2.2 m",
+    "weight": "75.0 kg",
+    "abilities": "Pressure, Unnerve, Mirror-Armor",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png"
   }
 }
