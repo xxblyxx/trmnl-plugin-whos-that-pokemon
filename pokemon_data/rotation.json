@@ -1,7 +1,7 @@
 {
   "cycle": 1,
-  "last_pokemon_id": 823,
-  "remaining_count": 886,
+  "last_pokemon_id": 11,
+  "remaining_count": 885,
   "remaining": [
     75,
     449,
@@ -887,7 +887,6 @@
     521,
     667,
     673,
-    207,
-    11
+    207
   ]
 }
