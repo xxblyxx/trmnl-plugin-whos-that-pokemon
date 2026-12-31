@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-30T23:23:27.765077",
+  "timestamp": "2026-12-31T19:40:43.613200",
   "pokemon_data": {
-    "id": "0011",
-    "name": "Metapod",
-    "types": "Bug",
-    "species": "Cocoon Pok\u00e9mon",
-    "height": "0.7 m",
-    "weight": "9.9 kg",
-    "abilities": "Shed-Skin",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png"
+    "id": "0207",
+    "name": "Gligar",
+    "types": "Ground, Flying",
+    "species": "Fly Scorpion Pok\u00e9mon",
+    "height": "1.1 m",
+    "weight": "64.8 kg",
+    "abilities": "Hyper-Cutter, Sand-Veil, Immunity",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/207.png"
   }
 }
