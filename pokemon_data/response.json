@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T19:37:44.334090",
+  "timestamp": "2027-01-02T18:01:32.209719",
   "pokemon_data": {
-    "id": "0673",
-    "name": "Gogoat",
-    "types": "Grass",
-    "species": "Mount Pok\u00e9mon",
-    "height": "1.7 m",
-    "weight": "91.0 kg",
-    "abilities": "Sap-Sipper, Grass-Pelt",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png"
+    "id": "0667",
+    "name": "Litleo",
+    "types": "Fire, Normal",
+    "species": "Lion Cub Pok\u00e9mon",
+    "height": "0.6 m",
+    "weight": "13.5 kg",
+    "abilities": "Rivalry, Unnerve, Moxie",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/667.png"
   }
 }
